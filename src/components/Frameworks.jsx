@@ -35,6 +35,14 @@ export function Frameworks() {
   );
 }
 
-const Icon = ({ src }) => (
-  <img src={src} className="duration-200 rounded-sm hover:scale-110" />
-);
+const Icon = ({ src }) => {
+  const name = src.split("/").pop().split(".")[0];
+  return (
+    <img
+      src={src}
+      alt={`${name} icon`}
+      loading="lazy"
+      className="duration-200 rounded-sm hover:scale-110"
+    />
+  );
+};

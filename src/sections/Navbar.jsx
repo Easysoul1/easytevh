@@ -36,7 +36,7 @@ const Navbar = () => {
             href="/"
             className="text-xl font-bold transition-colors text-neutral-400 hover:text-white"
           >
-            <img src="/assets/My logo.JPG" alt="logo" className="w-18 rounded-md"/>
+            <img src="/assets/My logo.JPG" alt="Adejumo Adedayo Logo" className="w-18 rounded-md" width="72" height="72" />
           </a>
           <button
             onClick={() => setIsOpen(!isOpen)}
