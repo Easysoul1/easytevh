@@ -36,7 +36,7 @@ const Navbar = () => {
             href="/"
             className="text-xl font-bold transition-colors text-neutral-400 hover:text-white"
           >
-            <img src="/assets/My logo.JPG" alt="logo" className="w-18 rounded-md"/>
+            <img src="/assets/My logo.JPG" alt="Adedayo logo" className="w-18 rounded-md"/>
           </a>
           <button
             onClick={() => setIsOpen(!isOpen)}
@@ -45,7 +45,7 @@ const Navbar = () => {
             <img
               src={isOpen ? "assets/close.svg" : "assets/menu.svg"}
               className="w-6 h-6"
-              alt="toggle"
+              alt={isOpen ? "Close menu" : "Open menu"}
             />
           </button>
           <nav className="hidden sm:flex">

@@ -1,8 +1,9 @@
-import { useRef } from "react";
+import { lazy, Suspense, useRef } from "react";
 import Card from "../components/Card";
-import { Globe } from "../components/globe";
 import CopyEmailButton from "../components/CopyEmailButton";
 import { Frameworks } from "../components/Frameworks";
+
+const Globe = lazy(() => import("../components/globe").then(m => ({ default: m.Globe })));
 
 const About = () => {
   const grid2Container = useRef();
@@ -14,6 +15,7 @@ const About = () => {
         <div className="flex items-end grid-default-color grid-1">
           <img
             src="assets/coding-pov.png"
+            alt="Coding point of view illustration"
             className="absolute scale-[1.75] -right-[5rem] -top-[1rem] md:scale-[3] md:left-50 md:inset-y-10 lg:scale-[2.5]"
           />
           <div className="z-10">
@@ -23,7 +25,7 @@ const About = () => {
               skills to deliver dynamic and software and web applications.
             </p>
           </div>
-          <div className="absolute inset-x-0 pointer-evets-none -bottom-4 h-1/2 sm:h-1/3 bg-gradient-to-t from-indigo" />
+          <div className="absolute inset-x-0 pointer-events-none -bottom-4 h-1/2 sm:h-1/3 bg-gradient-to-t from-indigo" />
         </div>
         {/* Grid 2 */}
         <div className="grid-default-color grid-2">
@@ -31,32 +33,37 @@ const About = () => {
             ref={grid2Container}
             className="flex items-center justify-center w-full h-full"
           >
-            <p className="flex items-end text-5xl text-gray-500">
+            <p className="flex items-end text-5xl text-gray-500" title="Software design is a craft, not just code">
               CODE IS CRAFT
             </p>
             <Card
               style={{ rotate: "75deg", top: "30%", left: "20%" }}
               text="GRASP"
+              title="General Responsibility Assignment Software Patterns"
               containerRef={grid2Container}
             />
             <Card
               style={{ rotate: "-30deg", top: "60%", left: "45%" }}
               text="SOLID"
+              title="Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, Dependency Inversion"
               containerRef={grid2Container}
             />
             <Card
               style={{ rotate: "90deg", bottom: "30%", left: "70%" }}
               text="Design Patterns"
+              title="Reusable solutions to common software design problems"
               containerRef={grid2Container}
             />
             <Card
               style={{ rotate: "-45deg", top: "55%", left: "0%" }}
               text="Design Principles"
+              title="Foundational guidelines for writing maintainable software"
               containerRef={grid2Container}
             />
             <Card
               style={{ rotate: "20deg", top: "10%", left: "38%" }}
               text="SRP"
+              title="Single Responsibility Principle — a class should have only one reason to change"
               containerRef={grid2Container}
             />
             <Card
@@ -81,11 +88,13 @@ const About = () => {
           <div className="z-10 w-[50%]">
             <p className="headtext">Time Zone</p>
             <p className="subtext">
-              I&apos;m based in Mars, and open to remote work worldwide
+              I&apos;m based in Mars (the code planet), and open to remote work worldwide
             </p>
           </div>
           <figure className="absolute left-[30%] top-[10%]">
-            <Globe />
+            <Suspense fallback={<div className="size-[30rem] animate-pulse rounded-full bg-storm" />}>
+              <Globe />
+            </Suspense>
           </figure>
         </div>
         {/* Grid 4 */}
@@ -100,9 +109,9 @@ const About = () => {
         {/* Grid 5 */}
         <div className="grid-default-color grid-5">
           <div className="z-10 w-[50%]">
-            <p className="headText">Teck Stack</p>
+            <p className="headtext">Tech Stack</p>
             <p className="subtext">
-              I specialize in a variety of languages, frameworks, and tools taht
+              I specialize in a variety of languages, frameworks, and tools that
               allow me to build robust and scalable applications
             </p>
           </div>

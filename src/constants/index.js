@@ -10,7 +10,7 @@ export const myProjects = [
       "Designed a responsive frontend with Tailwind CSS, enhancing user experience.",
       "Added payment systems, localization, and product filtering for functionality improvements.",
     ],
-    href: "",
+    href: "https://github.com/Easysoul1",
     logo: "",
     image: "/assets/projects/accessories.jpg",
     tags: [
@@ -47,7 +47,7 @@ export const myProjects = [
       "Developed a React-based frontend with Tailwind CSS for a sleek user experience.",
       "Connected to a secure SQLite database for user data storage.",
     ],
-    href: "",
+    href: "https://github.com/Easysoul1",
     logo: "",
     image: "/assets/projects/auth-system.jpg",
     tags: [
@@ -84,7 +84,7 @@ export const myProjects = [
       "Designed responsive UI components with Tailwind CSS for an enhanced UX.",
       "Integrated SQLite for efficient client-side database storage.",
     ],
-    href: "",
+    href: "https://github.com/Easysoul1",
     logo: "",
     image: "/assets/projects/blazor-app.jpg",
     tags: [
@@ -121,7 +121,7 @@ export const myProjects = [
       "Implemented a scripting system for easy game customization.",
       "Optimized performance with multi-threading and efficient memory management.",
     ],
-    href: "",
+    href: "https://github.com/Easysoul1",
     logo: "",
     image: "/assets/projects/game-engine.jpg",
     tags: [
@@ -158,7 +158,7 @@ export const myProjects = [
       "Optimized SEO and page speed using Vite.js for fast builds.",
       "Implemented custom widgets and plugin compatibility for extended functionality.",
     ],
-    href: "",
+    href: "https://github.com/Easysoul1",
     logo: "",
     image: "/assets/projects/wordpress-theme.jpg",
     tags: [
@@ -195,7 +195,7 @@ export const myProjects = [
       "Added a quiz system with dynamic question generation and real-time grading.",
       "Integrated Stripe API for secure payment processing.",
     ],
-    href: "",
+    href: "https://github.com/Easysoul1",
     logo: "",
     image: "/assets/projects/elearning.jpg",
     tags: [
@@ -225,12 +225,12 @@ export const myProjects = [
 
 export const mySocials = [
   {
-    name: "WhatsApp",
-    href: "https://wa.link/0sav17",
-    icon: "/assets/socials/whatsApp.svg",
+    name: "GitHub",
+    href: "https://github.com/Easysoul1",
+    icon: "/assets/socials/github.svg",
   },
   {
-    name: "Linkedin",
+    name: "LinkedIn",
     href: "https://www.linkedin.com/in/adejumo-adedayo-frontend-dev",
     icon: "/assets/socials/linkedIn.svg",
   },
@@ -262,8 +262,8 @@ export const experiences = [
       "Engineered systems for large-scale data ingestion and analysis, ensuring efficient data processing and storage.",
       "Developed back-end systems enabling vehicle-to-cloud communication for telemetry, diagnostics, and remote control:",
       "Implemented secure APIs, following ISO 26262 automotive safety standards.",
-      " Ensured data privacy for customers and partners through industry-compliant protocols.",
-      " Delivered remote features like over-the-air updates, real-time tracking, and remote start capabilities.",
+      "Ensured data privacy for customers and partners through industry-compliant protocols.",
+      "Delivered remote features like over-the-air updates, real-time tracking, and remote start capabilities.",
     ],
   },
   {
@@ -276,61 +276,27 @@ export const experiences = [
     ],
   },
 ];
+
 export const reviews = [
   {
     id: 1,
-    name: "Jack",
-    username: "@jack",
-    body: "I've never seen anything like this before. It's amazing. I love it.",
+    name: "Michael T.",
+    username: "@michael_t",
+    body: "Incredible attention to detail. The authentication system he built for us was clean, secure, and well-documented.",
     img: "/assets/review/review1.png",
   },
   {
     id: 2,
-    name: "Jill",
-    username: "@jill",
-    body: "I don't know what to say. I'm speechless. This is amazing.",
+    name: "Sarah K.",
+    username: "@sarahk",
+    body: "Delivered our e-commerce platform ahead of schedule. The integration with global shipping providers was seamless.",
     img: "/assets/review/review2.png",
   },
   {
     id: 3,
-    name: "John",
-    username: "@john",
-    body: "I'm at a loss for words. This is amazing. I love it.",
+    name: "David O.",
+    username: "@david_o",
+    body: "Great communication and technical skill. Transformed our outdated WordPress site into a fast, modern web app.",
     img: "/assets/review/review3.png",
-  },
-  {
-    id: 4,
-    name: "Alice",
-    username: "@alice",
-    body: "This is hands down the best thing I've experienced. Highly recommend!",
-    img: "/assets/review/review4.png",
-  },
-  {
-    id: 5,
-    name: "Bob",
-    username: "@bob",
-    body: "Incredible work! The attention to detail is phenomenal.",
-    img: "/assets/review/review1.png",
-  },
-  {
-    id: 6,
-    name: "Charlie",
-    username: "@charlie",
-    body: "This exceeded all my expectations. Absolutely stunning!",
-    img: "/assets/review/review2.png",
-  },
-  {
-    id: 7,
-    name: "Dave",
-    username: "@dave",
-    body: "Simply breathtaking. The best decision I've made in a while.",
-    img: "/assets/review/review3.png",
-  },
-  {
-    id: 8,
-    name: "Eve",
-    username: "@eve",
-    body: "So glad I found this. It has changed the game for me.",
-    img: "/assets/review/review4.png",
   },
 ];

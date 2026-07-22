@@ -1,14 +1,16 @@
 import { motion } from "motion/react";
-const Card = ({ style, text, image, containerRef }) => {
+const Card = ({ style, text, image, title, containerRef, children }) => {
   return image && !text ? (
     <motion.img
       className="absolute w-15 cursor-grab"
       src={image}
+      alt={`Draggable ${image.split("/").pop().replace(/\.[^/.]+$/, "")}`}
       style={style}
       whileHover={{ scale: 1.05 }}
       drag
       dragConstraints={containerRef}
       dragElastic={1}
+      title={title}
     />
   ) : (
     <motion.div
@@ -18,8 +20,9 @@ const Card = ({ style, text, image, containerRef }) => {
       drag
       dragConstraints={containerRef}
       dragElastic={1}
+      title={title}
     >
-      {text}
+      {text || children}
     </motion.div>
   );
 };
