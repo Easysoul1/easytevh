@@ -239,6 +239,11 @@ export const mySocials = [
     href: "https://x.com/easy_soul1",
     icon: "/assets/socials/twitter.svg",
   },
+  {
+    name: "WhatsApp",
+    href: "https://wa.link/0sav17",
+    icon: "/assets/socials/whatsApp.svg",
+  },
 ];
 
 export const experiences = [
