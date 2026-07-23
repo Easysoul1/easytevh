@@ -36,7 +36,7 @@ const Navbar = () => {
             href="/"
             className="text-xl font-bold transition-colors text-neutral-400 hover:text-white"
           >
-            <img src="/assets/My logo.JPG" alt="Adedayo logo" className="w-18 rounded-md"/>
+            <img src="/assets/My logo.webp" alt="Adedayo logo" className="w-18 rounded-md"/>
           </a>
           <button
             onClick={() => setIsOpen(!isOpen)}

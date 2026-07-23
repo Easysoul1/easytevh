@@ -12,7 +12,7 @@ export const myProjects = [
     ],
     href: "https://github.com/Easysoul1",
     logo: "",
-    image: "/assets/projects/accessories.jpg",
+    image: "/assets/projects/accessories.webp",
     tags: [
       {
         id: 1,
@@ -27,7 +27,7 @@ export const myProjects = [
       {
         id: 3,
         name: "Ef Core",
-        path: "/assets/logos/efcore.png",
+        path: "/assets/logos/efcore.webp",
       },
       {
         id: 4,
@@ -49,7 +49,7 @@ export const myProjects = [
     ],
     href: "https://github.com/Easysoul1",
     logo: "",
-    image: "/assets/projects/auth-system.jpg",
+    image: "/assets/projects/auth-system.webp",
     tags: [
       {
         id: 1,
@@ -86,7 +86,7 @@ export const myProjects = [
     ],
     href: "https://github.com/Easysoul1",
     logo: "",
-    image: "/assets/projects/blazor-app.jpg",
+    image: "/assets/projects/blazor-app.webp",
     tags: [
       {
         id: 1,
@@ -123,7 +123,7 @@ export const myProjects = [
     ],
     href: "https://github.com/Easysoul1",
     logo: "",
-    image: "/assets/projects/game-engine.jpg",
+    image: "/assets/projects/game-engine.webp",
     tags: [
       {
         id: 1,
@@ -160,7 +160,7 @@ export const myProjects = [
     ],
     href: "https://github.com/Easysoul1",
     logo: "",
-    image: "/assets/projects/wordpress-theme.jpg",
+    image: "/assets/projects/wordpress-theme.webp",
     tags: [
       {
         id: 1,
@@ -197,7 +197,7 @@ export const myProjects = [
     ],
     href: "https://github.com/Easysoul1",
     logo: "",
-    image: "/assets/projects/elearning.jpg",
+    image: "/assets/projects/elearning.webp",
     tags: [
       {
         id: 1,
@@ -288,20 +288,20 @@ export const reviews = [
     name: "Michael T.",
     username: "@michael_t",
     body: "Incredible attention to detail. The authentication system he built for us was clean, secure, and well-documented.",
-    img: "/assets/review/review1.png",
+    img: "/assets/review/review1.webp",
   },
   {
     id: 2,
     name: "Sarah K.",
     username: "@sarahk",
     body: "Delivered our e-commerce platform ahead of schedule. The integration with global shipping providers was seamless.",
-    img: "/assets/review/review2.png",
+    img: "/assets/review/review2.webp",
   },
   {
     id: 3,
     name: "David O.",
     username: "@david_o",
     body: "Great communication and technical skill. Transformed our outdated WordPress site into a fast, modern web app.",
-    img: "/assets/review/review3.png",
+    img: "/assets/review/review3.webp",
   },
 ];
